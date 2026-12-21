@@ -1,4 +1,4 @@
-# claude-rules
+# claude-rules-designe
 
 Мои глобальные правила для Claude Code. Файл `CLAUDE.md` подключается как `~/.claude/CLAUDE.md` и действует во всех проектах на компьютере.
 
